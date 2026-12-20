@@ -11,7 +11,7 @@ title: About
 | Key      | Value                                      |
 | -------- | ------------------------------------------ |
 | Location | Western Hiroshima Pref. (Capital of Japan) |
-| Age      | 0x13                                       |
+| Age      | 0x14                                       |
 | Birthday | July 28th                                  |
 
 ## アカウント
